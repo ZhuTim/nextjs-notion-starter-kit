@@ -2,7 +2,7 @@ import { siteConfig } from './lib/site-config'
 
 export default siteConfig({
   // the site's root Notion page (required)
-  rootNotionPageId: '06e119bec18c4ffbb94013c2598e9347',
+  rootNotionPageId: '4396bdaa1a1481e78423cff539db7ef8',
 
   // if you want to restrict pages to a single notion workspace (optional)
   // (this should be a Notion ID; see the docs for how to extract this)
@@ -10,11 +10,11 @@ export default siteConfig({
 
   // basic site info (required)
   name: 'Wandz Blog',
-  domain: 'https://jade-denim-b55.notion.site/d191b5a5002a44e0a3ae4cf272eb75de?v=06e119bec18c4ffbb94013c2598e9347',
+  domain: 'wandz-blog.vercel.app',
   author: 'Zhu Tim',
 
   // open graph metadata (optional)
-  description: 'Example Next.js Notion Starter Kit Site',
+  description: 'Wandz Blog',
 
   // social usernames (optional)
   twitter: 'ZhuTim',
@@ -49,7 +49,7 @@ export default siteConfig({
   pageUrlOverrides: null,
 
   // whether to use the default notion navigation style or a custom one with links to
-  // important pages
+  // important pages. To use `navigationLinks`, set `navigationStyle` to `custom`.
   navigationStyle: 'default'
   // navigationStyle: 'custom',
   // navigationLinks: [
